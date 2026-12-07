@@ -1,0 +1,201 @@
+<!doctype html>
+<html lang="pt-BR" id="inicio">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#fbf4e8">
+  <meta name="description" content="Conheça o cardápio de demonstração da Padaria Pão da Esquina, com pães, bolos, folhados e encomendas pelo WhatsApp.">
+  <title>Padaria Pão da Esquina | Demonstração</title>
+  <link rel="stylesheet" href="estilos.css">
+  <script src="site.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+  <p class="demo-banner">Site de demonstração · Padaria fictícia</p>
+
+  <header class="header">
+    <div class="container header-inner">
+      <a class="brand" href="#inicio" aria-label="Padaria Pão da Esquina, início">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span class="brand-name"><span>PADARIA</span>Pão da Esquina</span>
+      </a>
+      <nav aria-label="Navegação principal">
+        <a href="#cardapio">Cardápio</a>
+        <a href="#encomendas">Encomendas</a>
+        <a href="#visita">Visite a padaria</a>
+      </nav>
+      <a class="button button-small" href="#encomendas" data-order="geral">Chamar no WhatsApp</a>
+    </div>
+  </header>
+
+  <main id="conteudo">
+    <section class="hero" aria-labelledby="titulo">
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow">Cidade Baixa · Porto Alegre</p>
+          <h1 id="titulo">Pão quentinho.<br><em>Café passado.</em></h1>
+          <p class="intro">Passe na esquina para um café ou leve para casa pães, bolos e folhados. Para a próxima reunião, encomende pelo WhatsApp e retire no balcão.</p>
+          <div class="actions">
+            <a class="button" href="#encomendas" data-order="geral">Fazer encomenda</a>
+            <a class="button button-outline" href="#cardapio">Ver cardápio</a>
+          </div>
+        </div>
+        <figure class="hero-figure">
+          <img src="fornada.webp" alt="Pão rústico de casca dourada sobre uma tábua de madeira" width="1280" height="1600" fetchpriority="high">
+        </figure>
+      </div>
+    </section>
+
+    <div class="quick-info">
+      <dl class="container quick-info-inner">
+        <div>
+          <dt>Segunda a sábado</dt>
+          <dd>7h às 19h</dd>
+        </div>
+        <div>
+          <dt>Domingo</dt>
+          <dd>7h às 12h</dd>
+        </div>
+        <div>
+          <dt>Encomendas</dt>
+          <dd>Retirada no balcão</dd>
+        </div>
+      </dl>
+    </div>
+
+    <section class="menu section-spacing" id="cardapio" aria-labelledby="titulo-cardapio">
+      <div class="container">
+        <div class="section-intro">
+          <h2 id="titulo-cardapio">Do forno para a mesa</h2>
+          <p>Escolha o que quer levar e consulte a disponibilidade da fornada pelo WhatsApp.</p>
+        </div>
+        <ul class="menu-grid">
+          <li class="menu-card">
+            <img src="paes.webp" alt="Pão de casca dourada já fatiado" width="900" height="600" loading="lazy" decoding="async">
+            <div class="menu-card-copy">
+              <h3>Pães do dia</h3>
+              <p>Pão francês, pão de leite, pão integral e pão rústico para dividir à mesa.</p>
+              <a class="text-link" href="#encomendas" data-order="paes">Consultar fornada</a>
+            </div>
+          </li>
+          <li class="menu-card">
+            <img src="bolos.webp" alt="Fatia de bolo de chocolate e café sobre o balcão" width="900" height="600" loading="lazy" decoding="async">
+            <div class="menu-card-copy">
+              <h3>Bolos caseiros</h3>
+              <p>Cenoura com chocolate, fubá e bolo de laranja. Em fatias ou inteiros por encomenda.</p>
+              <a class="text-link" href="#encomendas" data-order="bolos">Consultar sabores</a>
+            </div>
+          </li>
+          <li class="menu-card">
+            <img src="folhados.webp" alt="Croissants dourados servidos em um prato branco" width="900" height="600" loading="lazy" decoding="async">
+            <div class="menu-card-copy">
+              <h3>Folhados e salgados</h3>
+              <p>Croissants para o café, pão de queijo para levar e bandejas de salgados para compartilhar.</p>
+              <a class="text-link" href="#encomendas" data-order="salgados">Consultar opções</a>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="orders section-spacing" id="encomendas" aria-labelledby="titulo-encomendas">
+      <div class="container">
+        <div class="orders-inner">
+          <div class="orders-copy">
+            <p class="eyebrow">Bolos inteiros e bandejas</p>
+            <h2 id="titulo-encomendas">Encomende para a sua próxima mesa</h2>
+            <p>Para um café no trabalho, um aniversário ou o almoço de domingo, combine o pedido e retire tudo no balcão.</p>
+            <a class="button button-light" href="#visita" data-order="geral">Consultar encomenda no WhatsApp</a>
+          </div>
+          <ol class="order-steps">
+            <li><strong>Escolha o que servir</strong><span>Informe os itens, a quantidade ou o número de pessoas.</span></li>
+            <li><strong>Combine a retirada</strong><span>Envie o dia e o horário desejados para consultar prazo e valor.</span></li>
+            <li><strong>Retire no balcão</strong><span>Depois de confirmar o pedido, passe na padaria no horário combinado.</span></li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <section class="visit section-spacing" id="visita" aria-labelledby="titulo-visita">
+      <div class="container visit-inner">
+        <figure class="visit-figure">
+          <img src="padaria.webp" alt="Balcão de madeira com pães e folhados em exposição" width="1200" height="1000" loading="lazy" decoding="async">
+        </figure>
+        <div class="visit-copy">
+          <p class="eyebrow">Nossa localização</p>
+          <h2 id="titulo-visita">Passe na Esquina</h2>
+          <p>Uma parada para o café da manhã, para buscar o pão da tarde ou para retirar sua encomenda.</p>
+          <dl class="visit-details">
+            <div>
+              <dt>Bairro</dt>
+              <dd>Cidade Baixa · Porto Alegre, RS</dd>
+            </div>
+            <div>
+              <dt>Horário</dt>
+              <dd>Segunda a sábado, das 7h às 19h<br>Domingo, das 7h às 12h</dd>
+            </div>
+          </dl>
+          <a class="button button-outline" href="https://www.google.com/maps/search/?api=1&amp;query=Cidade+Baixa%2C+Porto+Alegre%2C+RS" target="_blank" rel="noopener">Ver bairro no mapa<span class="sr-only"> (abre em nova aba)</span></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="faq section-spacing" aria-labelledby="titulo-faq">
+      <div class="container faq-inner">
+        <h2 id="titulo-faq">Antes de pedir</h2>
+        <div class="faq-list">
+          <details>
+            <summary>Com que antecedência devo encomendar?</summary>
+            <p>Envie a data, o horário e a quantidade. O prazo é combinado conforme o tamanho do pedido e a disponibilidade da padaria.</p>
+          </details>
+          <details>
+            <summary>Posso pedir um bolo inteiro?</summary>
+            <p>Sim. Consulte os sabores e informe para quantas pessoas será o bolo. A padaria confirma as opções e o valor antes de fechar o pedido.</p>
+          </details>
+          <details>
+            <summary>Como consulto os ingredientes?</summary>
+            <p>Pergunte pelo WhatsApp sobre os ingredientes do item que você escolheu. Informe alergias e restrições antes de confirmar.</p>
+          </details>
+          <details>
+            <summary>Onde retiro a encomenda?</summary>
+            <p>A retirada é no balcão, no dia e horário confirmados pelo atendimento.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-inner">
+        <div>
+          <span class="footer-name">Padaria Pão da Esquina</span>
+          <p>Demonstração de site para comércio local</p>
+        </div>
+        <a class="text-link" href="#inicio">Voltar ao início</a>
+      </div>
+      <details class="credits">
+        <summary>Créditos das fotos</summary>
+        <p>Imagens licenciadas pelo Unsplash.
+          <a href="https://unsplash.com/photos/a-rustic-loaf-of-sourdough-bread-on-a-wooden-board-guFjW-4kjCc">Diego Arenas de Rodrigo</a>,
+          <a href="https://unsplash.com/photos/slices-of-crusty-bread-on-a-wooden-board-bN3eRUGnO6k">Viktor SOLOMONIK</a>,
+          <a href="https://unsplash.com/photos/chocolate-cake-and-coffee-on-table-YA3O-KZ5wD4">Michael Navarro</a>,
+          <a href="https://unsplash.com/photos/baked-croissants-93NV4sBJs_M">Paul Hanaoka</a> e
+          <a href="https://unsplash.com/photos/pastries-displayed-on-a-shelf-in-a-bakery-GAineoqNbbI">Thamy N.</a>
+        </p>
+      </details>
+    </div>
+  </footer>
+
+  <dialog id="whatsapp-demo" aria-labelledby="titulo-whatsapp" aria-describedby="descricao-whatsapp">
+    <div class="dialog-inner">
+      <p class="eyebrow">Prévia do WhatsApp</p>
+      <h2 id="titulo-whatsapp">Mensagem de encomenda</h2>
+      <p id="descricao-whatsapp">No site da sua empresa, o botão abre o WhatsApp comercial com a mensagem pronta para o visitante enviar.</p>
+      <blockquote id="mensagem-whatsapp"></blockquote>
+      <form method="dialog"><button type="submit" class="button" autofocus>Voltar ao site</button></form>
+    </div>
+  </dialog>
+</body>
+</html>
